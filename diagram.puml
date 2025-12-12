@@ -1,0 +1,79 @@
+@startuml
+class Shopper { }
+class PDP { }
+class Cart { }
+class eSW Frontend { }
+class Geo Logic { }
+class FRONTEND { }
+class ATC { }
+class (eSW Redirect GS70) { }
+class CART SVCS { }
+class CMD { }
+class QRY { }
+class Partner Cart PreOrder Worker { }
+class Cart Reviews { }
+class Summarian { }
+class BUY / Backend { }
+class \ { }
+class CPA { }
+class \ { }
+class MOVE { }
+class PRICE { }
+class SKUs { }
+class PRODUCTS { }
+class IMAGES { }
+class CONTENT { }
+class PARTNER SKUs { }
+class Chk GTIN { }
+class Reservation { }
+class Fulfill/Prom Ops { }
+class Cart Reviews { }
+class Partner Cart Status { }
+class Calcs { }
+class Payment { }
+class Res Proxy { }
+class PromOp Proxy { }
+class ORDER MGT { }
+class Order Create { }
+class VFOC Adapter (Cloud) { }
+class Product Catalog { }
+class PreOrder { }
+class Global Store: Mexico Checkout V1.6 Cliff Aaby, 6/7/25 { }
+class BUY / PCart { }
+class Login/Reg { }
+class Accounts { }
+class Profile Mgt { }
+class Web Shell { }
+class T&T OM { }
+class PAC (VADC) { }
+class PARTNER HUB { }
+class PromOps Backup { }
+Shopper --> PDP
+Geo Logic --> Cart
+Cart --> eSW Frontend
+Shopper --> eSW Frontend
+Shopper --> Cart
+PDP --> CART SVCS
+Cart --> CART SVCS
+Cart --> CMD
+Cart --> QRY
+Partner Cart PreOrder Worker --> Summarian
+Cart Reviews --> Cart
+PRICE --> Partner Cart PreOrder Worker
+SKUs --> Partner Cart PreOrder Worker
+Partner Cart PreOrder Worker --> PRODUCTS
+Partner Cart PreOrder Worker --> IMAGES
+Partner Cart PreOrder Worker --> CONTENT
+Partner Cart PreOrder Worker --> PARTNER SKUs
+Cart --> Cart Reviews
+Payment --> Partner Cart Status
+PromOp Proxy --> Fulfill/Prom Ops
+Order Create --> VFOC Adapter (Cloud)
+Chk GTIN --> Partner Cart PreOrder Worker
+PreOrder --> Partner Cart PreOrder Worker
+Profile Mgt --> Web Shell
+Web Shell --> Accounts
+T&T OM --> PAC (VADC)
+Res Proxy --> Reservation
+PARTNER HUB --> Product Catalog
+@enduml
